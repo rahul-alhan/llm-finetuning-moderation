@@ -2,9 +2,13 @@ __pycache__/
 *.pyc
 .env
 .venv/
-data/
+# data/ is source code (prep.py) — only exclude generated artifacts:
+data/*.jsonl
+data/*.parquet
+data/*.csv
 artifacts/
 reports/
 *.gguf
 .pytest_cache/
+.pytest_tmp/
 *.egg-info/
