@@ -75,6 +75,17 @@ ollama run moderation "Classify: 'This product is amazing!'"
 
 ---
 
+## Running Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+Test configuration lives in `pyproject.toml` (`[tool.pytest.ini_options]`) — `testpaths = ["tests"]` and `pythonpath = ["."]` so the package modules resolve without an editable install.
+
+---
+
 ## Dataset Schema (ChatML)
 
 ```jsonl

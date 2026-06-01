@@ -16,5 +16,3 @@ pyarrow>=15.0.0
 # Export (GGUF tooling sits in llama.cpp — see export/to_gguf.py for the shell calls)
 sentencepiece>=0.2.0
 protobuf>=4.25.0
-
-pytest>=8.0.0
